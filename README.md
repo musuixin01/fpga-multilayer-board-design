@@ -29,6 +29,7 @@
 │   ├── SYN.PcbLib           # PCB 封装库
 │   ├── SchLibYuSuMask.SchLib
 │   └── Project Outputs for PCB_SYN/  # DRC 等输出
+├── backups/latest/          # 每类设计文件最新的一份历史备份
 └── docs/
     └── FPGA-multilayer-board-project-proposal.pdf
 ```
@@ -45,4 +46,4 @@
 
 ## 说明
 
-仓库保留核心设计源文件和已有的项目输出；Altium 自动生成的本地历史版本及操作日志已通过 `.gitignore` 排除，以控制仓库体积。
+仓库保留核心设计源文件、已有的项目输出，以及每类设计文件最新的一份历史备份。其余 Altium 自动历史版本及操作日志已通过 `.gitignore` 排除，以控制仓库体积。

@@ -11,3 +11,5 @@ Thumbs.db
 *.tmp
 *.~*
 
+# Keep the curated newest backup for each design-file type
+!backups/latest/*.Zip
