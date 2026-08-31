@@ -1,0 +1,13 @@
+# Altium Designer local history and generated logs
+**/History/
+**/Project Logs for */
+**/__Previews/
+**/*.PcbDoc.htm
+
+# Common editor and operating-system files
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.~*
+
