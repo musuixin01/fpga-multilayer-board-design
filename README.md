@@ -17,6 +17,18 @@
 
 仓库内现有 DRC 报告记录为 `0` 个警告、`0` 个规则违规。该结果对应报告生成时的设计版本；后续修改 PCB 后应重新运行检查。
 
+## 设计预览
+
+### 原理图
+
+电源、时钟、复位、JTAG、Flash、LED、按键、扩展排针及 FPGA 各 Bank 的完整连接如下。可在仓库中[下载完整原理图 PDF](PCB_SYN/SYN.pdf)。
+
+![FPGA 最小系统原理图](docs/images/schematic.png)
+
+### PCB 布局布线图
+
+![FPGA 多层板 PCB 布局布线图](docs/images/pcb-layout.png)
+
 ## 仓库结构
 
 ```text
@@ -24,6 +36,7 @@
 ├── PCB_SYN/
 │   ├── PCB_SYN.PrjPcb       # Altium PCB 工程
 │   ├── SYN.SchDoc           # 原理图
+│   ├── SYN.pdf              # 原理图 PDF
 │   ├── SYN.PcbDoc           # PCB 设计
 │   ├── SYN.SchLib           # 原理图库
 │   ├── SYN.PcbLib           # PCB 封装库
@@ -31,7 +44,8 @@
 │   └── Project Outputs for PCB_SYN/  # DRC 等输出
 ├── backups/latest/          # 每类设计文件最新的一份历史备份
 └── docs/
-    └── FPGA-multilayer-board-project-proposal.pdf
+    ├── FPGA-multilayer-board-project-proposal.pdf
+    └── images/              # README 使用的原理图与 PCB 预览图
 ```
 
 ## 使用方法
