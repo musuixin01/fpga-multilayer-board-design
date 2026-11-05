@@ -34,6 +34,13 @@
 
 ## 系统架构
 
+<p align="center">
+  <img src="docs/images/system-overview.svg" alt="Cyclone IV FPGA 最小系统板电源、配置、时钟与扩展接口架构图" width="100%">
+</p>
+
+<sub>功能结构图用于快速理解板卡组成；PCB 布局图和完整原理图仍是硬件细节核对的依据。</sub>
+
+
 ```mermaid
 flowchart LR
     USB[USB Type-C 5 V] --> SW[电源开关]
